@@ -19,12 +19,12 @@
 	// Warning: {lightgreen}、{red}、{blue}, 2 of 3 colors can not be used at the same sentence
 	"messages"  //display message to everyone (Non-admin)
 	{
-		"playerjoin"		"[{green}!{default}] Player {olive}{PLAYERNAME} {blue}connected{default}. [{green}{PLAYERCOUNTRY}{default}]"
-		"playerdisc"		"[{green}!{default}] Player {olive}{PLAYERNAME} {red}disconnected{default}. [{green}{PLAYERCOUNTRY}{default}]"
+		"playerjoin"		"[{green}!{default}] Player {olive}{PLAYERNAME} {blue}connected{default}. [{green}{PLAYERCITY}{olive}, {green}{PLAYERREGION}{olive}, {green}{PLAYERCOUNTRY}{default}]"
+		"playerdisc"		"[{green}!{default}] Player {olive}{PLAYERNAME} {red}disconnected{default}. [{green}{PLAYERCITY}{olive}, {green}{PLAYERREGION}{olive}, {green}{PLAYERCOUNTRY}{default}]"
 	}
 	"messages_admin"  //only display message to adm
 	{
-		"playerjoin"		"[{green}!{default}] Player {olive}{PLAYERNAME} {blue}connected{default}. [{green}{PLAYERCOUNTRY}{default}]"
-		"playerdisc"		"[{green}!{default}] Player {olive}{PLAYERNAME} {red}disconnected{default}. [{green}{PLAYERCOUNTRY}{default}]"
+		"playerjoin"		"[{green}!{default}] Player {olive}{PLAYERNAME} {blue}connected{default}. [{green}{PLAYERCITY}{olive}, {green}{PLAYERREGION}{olive}, {green}{PLAYERCOUNTRY}{default}]"
+		"playerdisc"		"[{green}!{default}] Player {olive}{PLAYERNAME} {red}disconnected{default}. [{green}{PLAYERCITY}{olive}, {green}{PLAYERREGION}{olive}, {green}{PLAYERCOUNTRY}{default}]"
 	}
 }
